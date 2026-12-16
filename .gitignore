@@ -25,3 +25,7 @@ venv/
 data/raw/
 data/processed/
 data/integrated/
+
+# 임시 노트북 파일
+/Untitled.ipynb
+/Untitled1.ipynb
