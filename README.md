@@ -7,6 +7,12 @@
 
 ![비트코인 장기 가격 변화](figures/01_bitcoin_price_history.png)
 
+
+## 웹 대시보드 (Live Dashboard)
+
+[Bitcoin Market Analysis Dashboard](https://bitcoin-market-analysis-han02.streamlit.app)
+
+
 ## 1. 프로젝트 개요
 
 | 항목 | 내용 |
@@ -40,6 +46,8 @@
 | 데이터 시각화 | Matplotlib |
 | 개발 환경 | Jupyter Notebook |
 | 버전 관리 | Git, GitHub |
+| 웹 대시보드 | Streamlit |
+| 서비스 배포 | Streamlit Community Cloud |
 
 ## 4. 프로젝트 진행 과정
 
@@ -100,18 +108,24 @@
 ```text
 bitcoin_market_analysis/
 ├── README.md
+├── app.py                 # Streamlit 대시보드 실행
+├── requirements.txt       # 라이브러리 및 버전 관리
+├── .gitignore             # Git 관리 제외 설정
+├── .streamlit/
+│   └── config.toml        # 대시보드 테마 설정
 ├── data/
-│   ├── raw/          # 원본 데이터
-│   ├── processed/    # 정제 데이터
-│   └── integrated/   # 통합 데이터
-├── notebooks/        # 데이터 수집, 전처리, 통합 및 시각화 코드
-├── figures/          # 시각화 이미지
+│   ├── raw/               # 원본 데이터
+│   ├── processed/         # 정제 데이터
+│   └── integrated/        # 통합 데이터
+├── notebooks/             # 데이터 수집, 전처리, 통합 및 시각화
+├── figures/               # 시각화 이미지
 └── docs/
     ├── analysis_report.md
     ├── data_sources.md
     └── data_dictionary.md
 ```
 
+※ data/ 폴더는 데이터 제공처의 이용 및 재배포 조건을 고려하여 GitHub 업로드 대상에서 제외하였습니다.
 ## 7. 노트북 구성
 
 | 번호 | 노트북 | 주요 내용 |
@@ -140,19 +154,23 @@ bitcoin_market_analysis/
 - 주소 수는 실제 개인 지갑 및 투자자 수와 동일하지 않습니다.
 - 시각화 결과만으로 인과관계를 검증할 수 없습니다.
 
-## 10. 향후 발전 계획
+## 10. 프로젝트 진행 현황 및 향후 계획
 
-### Project 2 — 데이터 수집, 전처리 및 시각화
+### Mini Project 1–2 (통합) — Python 기반 데이터 분석 및 시각화 대시보드 구현
 
-- [x] 데이터 수집
-- [x] 데이터 전처리
-- [x] 데이터 통합
-- [x] 시각화
-- [x] 결과 보고서 작성
-- [x] 데이터 검증
-- [ ] 대시보드 제작 및 배포
+미니프로젝트 1과 2의 학습 내용을 하나의 프로젝트로 통합하여,
+데이터 수집부터 웹 대시보드 배포까지 전체 과정을 구현하였습니다.
 
-### Project 3 — 통계분석 및 AI 모델링
+- [x] 프로젝트 기획 및 가설 설정
+- [x] API 및 공개 자료 기반 데이터 수집
+- [x] 데이터 전처리 및 품질 검증
+- [x] 데이터 통합 및 파생변수 생성
+- [x] 데이터 시각화
+- [x] 분석 보고서 및 데이터 문서 작성
+- [x] GitHub 기반 버전 관리
+- [x] 시각화 대시보드 제작 및 웹 배포
+
+### Mini Project 3 — 통계 분석 및 AI 모델링 (예정)
 
 - [ ] 탐색적 데이터 분석 (EDA)
 - [ ] 통계적 가설 검정
@@ -160,6 +178,7 @@ bitcoin_market_analysis/
 - [ ] 머신러닝 및 딥러닝 기반 예측
 - [ ] 모델 성능 평가 및 검증
 - [ ] 문서형 데이터 RAG 활용
+- [ ] 기존 대시보드 고도화
 
 ## 11. 데이터 이용 안내
 
